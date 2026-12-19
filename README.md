@@ -1,8 +1,7 @@
 Engineer, PhD in materials science (mechanics and modelling).
 I went from physics research to computer vision on embedded systems.
 
-These repos are my **side projects**: maps, physics, home heating, DIY electronics, and tools for thinking.
-Some are finished, many are not...
+These repos are my **side projects**: maps, physics, home heating, DIY electronics, and tools and exploration of ideas... some are finished, many are not...
 
 Since April 2026 I have been building heavily with Claude Code.
 
@@ -14,10 +13,13 @@ Since April 2026 I have been building heavily with Claude Code.
 
 <table>
 <tr valign="top">
-<td width="25%"><a href="https://github.com/xdze2/versants"><img src="thumbs/versants.jpg" alt="Map of Pyrenees catchments split apart along the ridges"></a><br><b><a href="https://github.com/xdze2/versants">versants</a></b> · 2026<br>The Pyrenees cracked open along their ridges, as posters. <a href="https://xdze2.github.io/versants/">Web maps</a></td>
-<td width="25%"><a href="https://github.com/xdze2/24_heures_du_mans"><img src="thumbs/24_heures_du_mans.jpg" alt="Poster of every Le Mans race, one line per year"></a><br><b><a href="https://github.com/xdze2/24_heures_du_mans">24_heures_du_mans</a></b> · 2026<br>Every Le Mans race since 1923 and every car, on one A2 poster.</td>
+<td width="25%"><a href="https://github.com/xdze2/versants"><img src="thumbs/versants.jpg" alt="Map of Pyrenees catchments split apart along the ridges"></a><br><b><a href="https://github.com/xdze2/versants">versants</a></b> · 2026<br>The Pyrenees cracked open along their ridges. It comes from hiking there, and the feeling that each valley is a small world. <a href="https://xdze2.github.io/versants/">Web maps</a></td>
+<td width="25%"><a href="https://github.com/xdze2/24_heures_du_mans"><img src="thumbs/24_heures_du_mans.jpg" alt="Poster of every Le Mans race, one line per year"></a><br><b><a href="https://github.com/xdze2/24_heures_du_mans">24_heures_du_mans</a></b> · 2026<br>Every Le Mans race since 1923 and every car, on one A2 poster. Started as a gift for a car fan.</td>
 <td width="25%"><a href="https://github.com/xdze2/suffixedescommunes"><img src="thumbs/suffixedescommunes.jpg" alt="Map of France coloured by town name ending"></a><br><b><a href="https://github.com/xdze2/suffixedescommunes">suffixedescommunes</a></b> · 2020<br>French towns mapped by how their names end.</td>
-<td width="25%"><a href="https://github.com/xdze2/arbres2gre"><img src="thumbs/arbres2gre.jpg" alt="Map of Grenoble with every city tree as a dot"></a><br><b><a href="https://github.com/xdze2/arbres2gre">arbres2gre</a></b> · 2017<br>The trees of Grenoble, on a map. <a href="https://xdze2.github.io/arbres2gre/">Demo</a>, <a href="https://github.com/xdze2/arbresdegrenoble">data processing</a></td>
+<td width="25%"><a href="https://github.com/xdze2/arbres2gre"><img src="thumbs/arbres2gre.jpg" alt="Map of Grenoble with every city tree as a dot"></a><br><b><a href="https://github.com/xdze2/arbres2gre">arbres2gre</a></b> · 2017<br>The trees of Grenoble, from open data. Trees merge into larger shapes as you zoom out. <a href="https://xdze2.github.io/arbres2gre/">Demo</a>, <a href="https://github.com/xdze2/arbresdegrenoble">data processing</a></td>
+</tr>
+<tr valign="top">
+<td width="25%"><a href="https://github.com/xdze2/uneplaneteausommet"><img src="thumbs/uneplaneteausommet.jpg" alt="Hand-drawn sketch of planets lined up by distance and matched to nearby mountain summits"></a><br><b><a href="https://github.com/xdze2/uneplaneteausommet">uneplaneteausommet</a></b> · 2017<br>Finding summits around Grenoble whose distances match the solar system, for a mountain-sized planetarium.</td>
 </tr>
 </table>
 
@@ -25,10 +27,10 @@ Since April 2026 I have been building heavily with Claude Code.
 
 <table>
 <tr valign="top">
-<td width="25%"><a href="https://github.com/xdze2/agentic-open-builder"><img src="thumbs/agentic-open-builder.jpg" alt="3D viewer showing a pen plotter assembly"></a><br><b><a href="https://github.com/xdze2/agentic-open-builder">agentic-open-builder</a></b> · 2026<br>Design a machine by pointing at 3D parts and talking to an AI agent.</td>
-<td width="25%"><a href="https://github.com/xdze2/roof-simulator"><img src="thumbs/roof-simulator.jpg" alt="U-shaped floor plan and its 3D roof"></a><br><b><a href="https://github.com/xdze2/roof-simulator">roof-simulator</a></b> · 2026<br>Draw a floor plan, get a hipped roof. <a href="https://xdze2.github.io/roof-simulator/">Demo</a></td>
-<td width="25%"><a href="https://github.com/xdze2/trois_molettes"><img src="thumbs/trois_molettes.jpg" alt="Prototype remote control with three knobs"></a><br><b><a href="https://github.com/xdze2/trois_molettes">trois_molettes</a></b> · 2026<br>An air-conditioner remote with three knobs and no screen. In progress.</td>
-<td width="25%"><a href="https://github.com/xdze2/pyrobot"><img src="thumbs/pyrobot.jpg" alt="Map of a room built by the robot, with obstacles and markers"></a><br><b><a href="https://github.com/xdze2/pyrobot">pyrobot</a></b> · 2026<br>A Raspberry Pi on wheels that maps the room and drives itself to a point.</td>
+<td width="25%"><a href="https://github.com/xdze2/agentic-open-builder"><img src="thumbs/agentic-open-builder.jpg" alt="3D viewer showing a pen plotter assembly"></a><br><b><a href="https://github.com/xdze2/agentic-open-builder">agentic-open-builder</a></b> · 2026<br>Design a machine by pointing at 3D parts and talking to an AI agent. The goal is to build a pen plotter.</td>
+<td width="25%"><a href="https://github.com/xdze2/roof-simulator"><img src="thumbs/roof-simulator.jpg" alt="U-shaped floor plan and its 3D roof"></a><br><b><a href="https://github.com/xdze2/roof-simulator">roof-simulator</a></b> · 2026<br>Draw a floor plan, get a hipped roof. A side project of a side project, about finding roofs in lidar data. <a href="https://xdze2.github.io/roof-simulator/">Demo</a></td>
+<td width="25%"><a href="https://github.com/xdze2/trois_molettes"><img src="thumbs/trois_molettes.jpg" alt="Prototype remote control with three knobs"></a><br><b><a href="https://github.com/xdze2/trois_molettes">trois_molettes</a></b> · 2026<br>An air-conditioner remote with three knobs and no screen, to learn electronics design with Claude. The prototype works; next, a proper PCB and a nice box.</td>
+<td width="25%"><a href="https://github.com/xdze2/pyrobot"><img src="thumbs/pyrobot.jpg" alt="Map of a room built by the robot, with obstacles and markers"></a><br><b><a href="https://github.com/xdze2/pyrobot">pyrobot</a></b> · 2026<br>A Raspberry Pi on wheels that maps the room and drives itself to a point. Started in 2022, revived with Claude.</td>
 </tr>
 </table>
 
@@ -39,7 +41,7 @@ Since April 2026 I have been building heavily with Claude Code.
 <td width="25%"><a href="https://xdze2.github.io/siteperso3.0/projects/woodwork/osb-table.html"><img src="thumbs/osb-table.jpg" alt="Desk made of OSB against a brick wall"></a><br><b><a href="https://xdze2.github.io/siteperso3.0/projects/woodwork/osb-table.html">OSB desk</a></b> · 2025<br>A desk cut from a single OSB panel, with legs that unbolt.</td>
 <td width="25%"><a href="https://github.com/xdze2/campervan"><img src="thumbs/campervan.jpg" alt="Sketch of a storage box for a van"></a><br><b><a href="https://github.com/xdze2/campervan">campervan</a></b><br>A small van turned into a camper, with simple removable boxes.</td>
 <td width="25%"><a href="https://xdze2.github.io/siteperso3.0/drawing/index.html"><img src="thumbs/drawing.jpg" alt="Pencil sketch of a tractor"></a><br><b><a href="https://xdze2.github.io/siteperso3.0/drawing/index.html">drawing</a></b><br>Pencil sketches, and notes on drawing.</td>
-<td width="25%"><a href="https://lowpolypose.vercel.app/"><img src="thumbs/lowpolypose.jpg" alt="Low-poly 3D figure standing, with its shadow"></a><br><b><a href="https://lowpolypose.vercel.app/">lowpolypose</a></b> · 2026<br>Timed drawing practice with low-poly 3D figures.</td>
+<td width="25%"><a href="https://lowpolypose.vercel.app/"><img src="thumbs/lowpolypose.jpg" alt="Low-poly 3D figure standing, with its shadow"></a><br><b><a href="https://lowpolypose.vercel.app/">lowpolypose</a></b> · 2026<br>Timed drawing practice with low-poly 3D figures. The view sways gently, to feel closer to a life drawing session.</td>
 </tr>
 </table>
 
@@ -47,9 +49,9 @@ Since April 2026 I have been building heavily with Claude Code.
 
 <table>
 <tr valign="top">
-<td width="33%"><a href="https://github.com/xdze2/strange_attractor"><img src="thumbs/strange_attractor.jpg" alt="Inside a Thomas attractor point cloud"></a><br><b><a href="https://github.com/xdze2/strange_attractor">strange_attractor</a></b> · 2019<br>Exploring the Thomas attractor. <a href="https://xdze2.github.io/chaotic-clouds/">Fly through it in 3D</a></td>
-<td width="33%"><a href="https://github.com/xdze2/perbak"><img src="thumbs/perbak.jpg" alt="Avalanche map of a sand pile model"></a><br><b><a href="https://github.com/xdze2/perbak">perbak</a></b> · 2020<br>Avalanches in a sand pile model (self-organized criticality).</td>
-<td width="33%"><a href="https://github.com/xdze2/thermogram"><img src="thumbs/thermogram.jpg" alt="Thermal circuit of a room"></a><br><b><a href="https://github.com/xdze2/thermogram">thermogram</a></b> · 2026<br>Describe a room, get a thermal model, fit it to sensor data.</td>
+<td width="33%"><a href="https://github.com/xdze2/strange_attractor"><img src="thumbs/strange_attractor.jpg" alt="Inside a Thomas attractor point cloud"></a><br><b><a href="https://github.com/xdze2/strange_attractor">strange_attractor</a></b> · 2019<br>Exploring the Thomas attractor, after reading James Gleick's book on chaos. <a href="https://xdze2.github.io/chaotic-clouds/">Fly through it in 3D</a></td>
+<td width="33%"><a href="https://github.com/xdze2/perbak"><img src="thumbs/perbak.jpg" alt="Avalanche map of a sand pile model"></a><br><b><a href="https://github.com/xdze2/perbak">perbak</a></b> · 2020<br>Avalanches in a sand pile model, to play with the physics after reading Per Bak's book.</td>
+<td width="33%"><a href="https://github.com/xdze2/thermogram"><img src="thumbs/thermogram.jpg" alt="Thermal circuit of a room"></a><br><b><a href="https://github.com/xdze2/thermogram">thermogram</a></b> · 2026<br>Can weather data and a few temperature sensors reveal how a house holds its heat? The model fits the measurements, but not well enough yet to pin down its parameters.</td>
 </tr>
 </table>
 
@@ -57,9 +59,9 @@ Since April 2026 I have been building heavily with Claude Code.
 
 <table>
 <tr valign="top">
-<td width="33%"><a href="https://github.com/xdze2/patent_decoder"><img src="thumbs/patent_decoder.jpg" alt="Patent drawings of a nail clipper beside their text"></a><br><b><a href="https://github.com/xdze2/patent_decoder">patent_decoder</a></b> · 2017<br>Read patents through their figures. <a href="https://xdze2.github.io/nailclipper/">Demo: nail clippers</a></td>
-<td width="33%"><a href="https://github.com/xdze2/raymond"><img src="thumbs/raymond.jpg" alt="Grid of cards describing a research field"></a><br><b><a href="https://github.com/xdze2/raymond">raymond</a></b> · 2026<br>A computer-assisted attempt at exhausting a subject.</td>
-<td width="33%"><a href="https://github.com/xdze2/pourfairequoi"><img src="thumbs/pourfairequoi.jpg" alt="Terminal task manager showing nested goals"></a><br><b><a href="https://github.com/xdze2/pourfairequoi">pourfairequoi</a></b> · 2026<br>A terminal task manager for <i>why</i> and <i>how</i>.</td>
+<td width="33%"><a href="https://github.com/xdze2/patent_decoder"><img src="thumbs/patent_decoder.jpg" alt="Patent drawings of a nail clipper beside their text"></a><br><b><a href="https://github.com/xdze2/patent_decoder">patent_decoder</a></b> · 2017<br>Read patents through their figures. Tested on nail clippers, because it is fun. <a href="https://xdze2.github.io/nailclipper/">Demo</a>, <a href="https://github.com/xdze2/patent_decoder/tree/v2">new version</a> (2026, with Claude Code)</td>
+<td width="33%"><a href="https://github.com/xdze2/raymond"><img src="thumbs/raymond.jpg" alt="Grid of cards describing a research field"></a><br><b><a href="https://github.com/xdze2/raymond">raymond</a></b> · 2026<br>A computer-assisted attempt at exhausting a subject. Not such a good idea after all; archived.</td>
+<td width="33%"><a href="https://github.com/xdze2/pourfairequoi"><img src="thumbs/pourfairequoi.jpg" alt="Terminal task manager showing nested goals"></a><br><b><a href="https://github.com/xdze2/pourfairequoi">pourfairequoi</a></b> · 2026<br>A task manager where tasks form a graph (a DAG), not a list. Go up to see <i>why</i>, the goals; go down to see <i>how</i>, step by step.</td>
 </tr>
 </table>
 
@@ -69,7 +71,6 @@ Since April 2026 I have been building heavily with Claude Code.
 **Maps and data**
 
 - [weather_heatmap](https://github.com/xdze2/weather_heatmap): hours spent in a temperature range, by month, across France
-- [uneplaneteausommet](https://github.com/xdze2/uneplaneteausommet): scale models of the solar system hidden between mountain summits
 - [diamondearth](https://github.com/xdze2/diamondearth): a hierarchical address system for the surface of the Earth
 - [OSM_et_Wikidata](https://github.com/xdze2/OSM_et_Wikidata): comparing OpenStreetMap and Wikidata
 - [spotigraph](https://github.com/xdze2/spotigraph): graphs of related artists from Spotify
