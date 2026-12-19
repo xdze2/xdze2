@@ -1,7 +1,8 @@
 Engineer, PhD in materials science (mechanics and modelling).
 I went from physics research to computer vision on embedded systems.
 
-These repos are my **side projects**: maps, physics, home heating, DIY electronics, and tools and exploration of ideas... some are finished, many are not...
+These repos are my **side projects**: maps, physics, home heating, DIY electronics, tools, and explorations of ideas.
+Some are finished, many are not...
 
 Since April 2026 I have been building heavily with Claude Code.
 
@@ -15,10 +16,7 @@ Since April 2026 I have been building heavily with Claude Code.
 <tr valign="top">
 <td width="25%"><a href="https://github.com/xdze2/versants"><img src="thumbs/versants.jpg" alt="Map of Pyrenees catchments split apart along the ridges"></a><br><b><a href="https://github.com/xdze2/versants">versants</a></b> · 2026<br>The Pyrenees cracked open along their ridges. It comes from hiking there, and the feeling that each valley is a small world. <a href="https://xdze2.github.io/versants/">Web maps</a></td>
 <td width="25%"><a href="https://github.com/xdze2/24_heures_du_mans"><img src="thumbs/24_heures_du_mans.jpg" alt="Poster of every Le Mans race, one line per year"></a><br><b><a href="https://github.com/xdze2/24_heures_du_mans">24_heures_du_mans</a></b> · 2026<br>Every Le Mans race since 1923 and every car, on one A2 poster. Started as a gift for a car fan.</td>
-<td width="25%"><a href="https://github.com/xdze2/suffixedescommunes"><img src="thumbs/suffixedescommunes.jpg" alt="Map of France coloured by town name ending"></a><br><b><a href="https://github.com/xdze2/suffixedescommunes">suffixedescommunes</a></b> · 2020<br>French towns mapped by how their names end.</td>
 <td width="25%"><a href="https://github.com/xdze2/arbres2gre"><img src="thumbs/arbres2gre.jpg" alt="Map of Grenoble with every city tree as a dot"></a><br><b><a href="https://github.com/xdze2/arbres2gre">arbres2gre</a></b> · 2017<br>The trees of Grenoble, from open data. Trees merge into larger shapes as you zoom out. <a href="https://xdze2.github.io/arbres2gre/">Demo</a>, <a href="https://github.com/xdze2/arbresdegrenoble">data processing</a></td>
-</tr>
-<tr valign="top">
 <td width="25%"><a href="https://github.com/xdze2/uneplaneteausommet"><img src="thumbs/uneplaneteausommet.jpg" alt="Hand-drawn sketch of planets lined up by distance and matched to nearby mountain summits"></a><br><b><a href="https://github.com/xdze2/uneplaneteausommet">uneplaneteausommet</a></b> · 2017<br>Finding summits around Grenoble whose distances match the solar system, for a mountain-sized planetarium.</td>
 </tr>
 </table>
@@ -49,8 +47,8 @@ Since April 2026 I have been building heavily with Claude Code.
 
 <table>
 <tr valign="top">
-<td width="33%"><a href="https://github.com/xdze2/strange_attractor"><img src="thumbs/strange_attractor.jpg" alt="Inside a Thomas attractor point cloud"></a><br><b><a href="https://github.com/xdze2/strange_attractor">strange_attractor</a></b> · 2019<br>Exploring the Thomas attractor, after reading James Gleick's book on chaos. <a href="https://xdze2.github.io/chaotic-clouds/">Fly through it in 3D</a></td>
-<td width="33%"><a href="https://github.com/xdze2/perbak"><img src="thumbs/perbak.jpg" alt="Avalanche map of a sand pile model"></a><br><b><a href="https://github.com/xdze2/perbak">perbak</a></b> · 2020<br>Avalanches in a sand pile model, to play with the physics after reading Per Bak's book.</td>
+<td width="33%"><a href="https://github.com/xdze2/strange_attractor"><img src="thumbs/strange_attractor.jpg" alt="Inside a Thomas attractor point cloud"></a><br><b><a href="https://github.com/xdze2/strange_attractor">strange_attractor</a></b> · 2019<br>Exploring the Thomas attractor, after reading James Gleick's book on chaos. Also a way to discover Potree, a point cloud viewer. <a href="https://xdze2.github.io/chaotic-clouds/">Fly through it in 3D</a></td>
+<td width="33%"><a href="https://github.com/xdze2/perbak"><img src="thumbs/perbak.jpg" alt="Avalanche map of a sand pile model"></a><br><b><a href="https://github.com/xdze2/perbak">perbak</a></b> · 2020<br>Avalanches in a sand pile model, to play with the physics after reading Per Bak's book, and to learn Julia.</td>
 <td width="33%"><a href="https://github.com/xdze2/thermogram"><img src="thumbs/thermogram.jpg" alt="Thermal circuit of a room"></a><br><b><a href="https://github.com/xdze2/thermogram">thermogram</a></b> · 2026<br>Can weather data and a few temperature sensors reveal how a house holds its heat? The model fits the measurements, but not well enough yet to pin down its parameters.</td>
 </tr>
 </table>
@@ -59,9 +57,10 @@ Since April 2026 I have been building heavily with Claude Code.
 
 <table>
 <tr valign="top">
-<td width="33%"><a href="https://github.com/xdze2/patent_decoder"><img src="thumbs/patent_decoder.jpg" alt="Patent drawings of a nail clipper beside their text"></a><br><b><a href="https://github.com/xdze2/patent_decoder">patent_decoder</a></b> · 2017<br>Read patents through their figures. Tested on nail clippers, because it is fun. <a href="https://xdze2.github.io/nailclipper/">Demo</a>, <a href="https://github.com/xdze2/patent_decoder/tree/v2">new version</a> (2026, with Claude Code)</td>
-<td width="33%"><a href="https://github.com/xdze2/raymond"><img src="thumbs/raymond.jpg" alt="Grid of cards describing a research field"></a><br><b><a href="https://github.com/xdze2/raymond">raymond</a></b> · 2026<br>A computer-assisted attempt at exhausting a subject. Not such a good idea after all; archived.</td>
-<td width="33%"><a href="https://github.com/xdze2/pourfairequoi"><img src="thumbs/pourfairequoi.jpg" alt="Terminal task manager showing nested goals"></a><br><b><a href="https://github.com/xdze2/pourfairequoi">pourfairequoi</a></b> · 2026<br>A task manager where tasks form a graph (a DAG), not a list. Go up to see <i>why</i>, the goals; go down to see <i>how</i>, step by step.</td>
+<td width="25%"><a href="https://github.com/xdze2/patent_decoder"><img src="thumbs/patent_decoder.jpg" alt="Patent drawings of a nail clipper beside their text"></a><br><b><a href="https://github.com/xdze2/patent_decoder">patent_decoder</a></b> · 2017<br>Read patents through their figures. Tested on nail clippers, because it is fun. <a href="https://xdze2.github.io/nailclipper/">Demo</a>, <a href="https://github.com/xdze2/patent_decoder/tree/v2">new version</a> (2026, with Claude Code)</td>
+<td width="25%"><a href="https://github.com/xdze2/raymond"><img src="thumbs/raymond.jpg" alt="Grid of cards describing a research field"></a><br><b><a href="https://github.com/xdze2/raymond">raymond</a></b> · 2026<br>A computer-assisted attempt at exhausting a subject. Not such a good idea after all; archived.</td>
+<td width="25%"><a href="https://github.com/xdze2/pourfairequoi"><img src="thumbs/pourfairequoi.jpg" alt="Terminal task manager showing nested goals"></a><br><b><a href="https://github.com/xdze2/pourfairequoi">pourfairequoi</a></b> · 2026<br>A task manager where tasks form a graph (a DAG), not a list. Go up to see <i>why</i>, the goals; go down to see <i>how</i>, step by step.</td>
+<td width="25%"><a href="https://github.com/xdze2/anpe2k26"><img src="thumbs/anpe2k26.jpg" alt="Diagram of a loop: an LLM summarizes companies, a human reviews, an LLM ranks"></a><br><b><a href="https://github.com/xdze2/anpe2k26">anpe2k26</a></b> · 2026<br>Exploring French company data (Sirene). A first experiment with an LLM inside a data processing loop.</td>
 </tr>
 </table>
 
@@ -70,6 +69,7 @@ Since April 2026 I have been building heavily with Claude Code.
 
 **Maps and data**
 
+- [suffixedescommunes](https://github.com/xdze2/suffixedescommunes) · 2020: French towns mapped by how their names end
 - [weather_heatmap](https://github.com/xdze2/weather_heatmap) · 2025: hours spent in a temperature range, by month, across France
 - [diamondearth](https://github.com/xdze2/diamondearth) · 2018: a hierarchical address system for the surface of the Earth
 - [OSM_et_Wikidata](https://github.com/xdze2/OSM_et_Wikidata) · 2018: comparing OpenStreetMap and Wikidata
