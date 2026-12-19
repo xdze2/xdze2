@@ -70,42 +70,40 @@ Since April 2026 I have been building heavily with Claude Code.
 
 **Maps and data**
 
-- [weather_heatmap](https://github.com/xdze2/weather_heatmap): hours spent in a temperature range, by month, across France
-- [diamondearth](https://github.com/xdze2/diamondearth): a hierarchical address system for the surface of the Earth
-- [OSM_et_Wikidata](https://github.com/xdze2/OSM_et_Wikidata): comparing OpenStreetMap and Wikidata
-- [spotigraph](https://github.com/xdze2/spotigraph): graphs of related artists from Spotify
-- [lebonjumpy](https://github.com/xdze2/lebonjumpy): graphs of Leboncoin search results
+- [weather_heatmap](https://github.com/xdze2/weather_heatmap) · 2025: hours spent in a temperature range, by month, across France
+- [diamondearth](https://github.com/xdze2/diamondearth) · 2018: a hierarchical address system for the surface of the Earth
+- [OSM_et_Wikidata](https://github.com/xdze2/OSM_et_Wikidata) · 2018: comparing OpenStreetMap and Wikidata
+- [spotigraph](https://github.com/xdze2/spotigraph) · 2021: graphs of related artists from Spotify
+- [lebonjumpy](https://github.com/xdze2/lebonjumpy) · 2024: graphs of Leboncoin search results
 
 **Heat and buildings**
 
-- [simuthermique](https://github.com/xdze2/simuthermique): dynamic thermal simulation of buildings
-- [thermique_appart](https://github.com/xdze2/thermique_appart): thermal model of an apartment
-- [multilayered-glazing](https://github.com/xdze2/multilayered-glazing): heat transfer through double and triple glazing
-- [heatcode](https://github.com/xdze2/heatcode): heat transfer formulas and code
-- [minimal_home_assistant](https://github.com/xdze2/minimal_home_assistant): Zigbee home sensors without Home Assistant
+- [simuthermique](https://github.com/xdze2/simuthermique) · 2020: dynamic thermal simulation of buildings
+- [thermique_appart](https://github.com/xdze2/thermique_appart) · 2017: thermal model of an apartment
+- [multilayered-glazing](https://github.com/xdze2/multilayered-glazing) · 2017: heat transfer through double and triple glazing
+- [heatcode](https://github.com/xdze2/heatcode) · 2017: heat transfer formulas and code
+- [minimal_home_assistant](https://github.com/xdze2/minimal_home_assistant) · 2025: Zigbee home sensors without Home Assistant
 
 **Materials science and physics**
 
-- [stretchablecorr](https://github.com/xdze2/stretchablecorr): digital image correlation, to measure deformation
-- [graph_XRD](https://github.com/xdze2/graph_XRD): X-ray diffraction data analysis
-- [peakfit](https://github.com/xdze2/peakfit): fitting peak-shaped data with SciPy
-- [pythonicFEM](https://github.com/xdze2/pythonicFEM): finite elements in a notebook
-- [dynaPhone](https://github.com/xdze2/dynaPhone): looking at a smartphone's inertial measurements
+- [stretchablecorr](https://github.com/xdze2/stretchablecorr) · 2020: digital image correlation, to measure deformation
+- [graph_XRD](https://github.com/xdze2/graph_XRD) · 2020: X-ray diffraction data analysis
+- [peakfit](https://github.com/xdze2/peakfit) · 2020: fitting peak-shaped data with SciPy
 
 **Text, citations and knowledge**
 
-- [design_space_explorer](https://github.com/xdze2/design_space_explorer): an LLM-maintained wiki of design decisions
-- [bibigraph-js](https://github.com/xdze2/bibigraph-js): citation network explorer ([demo](https://xdze2.github.io/bibigraph-js/), [first version](https://github.com/xdze2/bibigraph))
-- [graph_des_theses](https://github.com/xdze2/graph_des_theses): French PhD theses drawn as subway maps
-- [circularGraph](https://github.com/xdze2/circularGraph): semicircular graph layout with d3.js
-- [lesMotsDesJournaux](https://github.com/xdze2/lesMotsDesJournaux): the words of French newspapers over time
-- [motsPerdus](https://github.com/xdze2/motsPerdus): forgotten words, from Google n-grams
+- [design_space_explorer](https://github.com/xdze2/design_space_explorer) · 2026: an LLM-maintained wiki of design decisions
+- [bibigraph-js](https://github.com/xdze2/bibigraph-js) · 2018: citation network explorer ([demo](https://xdze2.github.io/bibigraph-js/), [first version](https://github.com/xdze2/bibigraph))
+- [graph_des_theses](https://github.com/xdze2/graph_des_theses) · 2019: French PhD theses drawn as subway maps
+- [circularGraph](https://github.com/xdze2/circularGraph) · 2014: semicircular graph layout with d3.js
+- [lesMotsDesJournaux](https://github.com/xdze2/lesMotsDesJournaux) · 2016: logging French newspaper headlines every day, then showing them as word clouds over longer periods. What made the news a month ago? A year ago?
+- [motsPerdus](https://github.com/xdze2/motsPerdus) · 2018: forgotten words, from Google n-grams
 
 **Hardware, 3D and the rest**
 
-- [smart_transistor](https://github.com/xdze2/smart_transistor): turning an old radio into a streaming player (planned)
-- [recursive_3d](https://github.com/xdze2/recursive_3d): recursive shapes in Blender
-- [implicitochrestra](https://github.com/xdze2/implicitochrestra): prototype for running interdependent computations
-- [deja](https://github.com/xdze2/deja): a to-do list in reverse ([demo](https://xdze2.github.io/deja/))
+- [smart_transistor](https://github.com/xdze2/smart_transistor) · 2026: turning an old radio into a streaming player (planned)
+- [recursive_3d](https://github.com/xdze2/recursive_3d) · 2022: recursive shapes in Blender
+- [implicitochrestra](https://github.com/xdze2/implicitochrestra) · 2025: prototype for running interdependent computations
+- [deja](https://github.com/xdze2/deja) · 2017: a to-do list in reverse ([demo](https://xdze2.github.io/deja/))
 
 </details>
